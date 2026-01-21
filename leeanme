@@ -1,0 +1,28 @@
+// Flujo del sistema que se esta usandondo 
+
+/*
+1.- Usuario escribe.
+2.- Evento Ocurre.
+3.- Estado cambia
+4.- Componente se re-renderiza
+5.- UI se actualiza
+
+En que paso no tocamos el DOM directamente
+
+en ninguno, React se encarga de todo.
+
+*/
+
+// Buscador como Sistema
+
+/*
+Usuario → emite intención
+SearchBox → Captura intencion
+Estado → decide
+Render → muestra resultado
+
+
+
+NOTA: ESTO NO ES UN CONJUNTO DE COMPONENTE, ES UN FLUJO
+*/
+
